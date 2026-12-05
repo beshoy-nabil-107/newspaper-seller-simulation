@@ -1,6 +1,6 @@
 # Newspaper Seller's Simulation
 
-**[Live Demo (Click Here)](https://your-vercel-link.vercel.app)**
+**[Live Demo (Click Here)](https://newspaper-seller-simulation.vercel.app)**
 
 ## Overview
 This project is a web-based Newspaper Seller's Simulation system developed as Assignment 4 for the Modeling and Simulation course at Future University in Egypt. It simulates daily newspaper purchasing and sales decisions with probabilistic newsday types (Good, Fair, and Poor) and demand distributions, generating probability distribution tables, a complete day-by-day simulation table, and summary performance statistics.
